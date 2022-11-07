@@ -1,6 +1,6 @@
 **Manage User**
 
-1. After you Sign In to the Workform apps, you can invite users in **Manage User** page. Click **'manage User'** on Dashboard page.
+1. After you Sign In to the Workform apps, you can invite users in **Manage User** page. Click **'Manage User'** on Dashboard page.
 2. Next click **Invite New** button.
 3. Enter the email address on **New user to invite** box.
 4. Enter the email address you want to invite on **New user to invite** box.
