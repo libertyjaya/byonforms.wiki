@@ -11,4 +11,3 @@
 8. Input user group on token box **User Group List**.
 5. Click **Invite** button.
    * Note : If you click **Back** button, it means canceling the user invite and will return to the Manage User page.
-6. After that "Upgrade is required"
