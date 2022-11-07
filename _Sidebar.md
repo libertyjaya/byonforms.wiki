@@ -18,6 +18,7 @@
 ### Manage your account 
 * [Account settings](./Account-Setting)
 * [Manage user](./Manage-User)
+* [Manage user group](./Manage-User)
 * [Manage category](./Manage-Category)
 * [Change subscription](./Change-Subscription)
 
