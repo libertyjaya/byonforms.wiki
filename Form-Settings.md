@@ -33,4 +33,4 @@ Here's what we can set in the form design :
    * Archive
 4. Dashboard Charts
 5. Form Dependencies
-6. Events handling
+6. Events Handling
