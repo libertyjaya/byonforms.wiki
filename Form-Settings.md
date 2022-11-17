@@ -26,12 +26,23 @@ Here's what we can set in the form design :
      > - Other layout
 3. Document Flow
    * Submisson
+     > Who can submit the form :
+     > - Public
+     > - All User
+     > - Selected groups or users
    * Approval 
      > - Require hierarchical approval
      > - Require approval by level
    * Release
+     > Who can see the list form :
+     > - Public
+     > - All User
+     > - Selected groups or users
    * Process Validation
    * Archive
+     > - Token box Archiver List : Input username which will have archive form authority
+     > - Switch button Auto Archive : The form automatically enters archive status after submission if the form does not have approval.
+     > - Switch button Allow to reopen (reopen the archived form).
 4. Dashboard Charts
 5. Form Dependencies
 6. Events Handling
