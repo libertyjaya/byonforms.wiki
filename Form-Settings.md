@@ -24,10 +24,11 @@ Here's what we can set in the form design :
      > - No document print
      > - Current layout
      > - Other layout
-
 3. Document Flow
    * Submisson
    * Approval 
+     > - Require hierarchical approval
+     > - Require approval by level
    * Release
    * Process Validation
    * Archive
