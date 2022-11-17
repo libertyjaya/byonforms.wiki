@@ -9,3 +9,16 @@ For setting the form can be done with several conditions :
 
 ***
 Here's what we can set in the form design :
+1. Form Name
+2. Data Control
+   * Data sourche
+   * Document print
+3. Document Flow
+   * Submisson
+   * Approval 
+   * Release
+   * Process Validation
+   * Archive
+4. Dashboard Charts
+5. Form Dependencies
+6. Events handling
