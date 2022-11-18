@@ -27,18 +27,20 @@ Here's what we can set in the form design :
 3. Document Flow
    * Submisson
      > Who can submit the form :
-     > - Public
-     > - All User
-     > - Selected groups or users
+     > - Public : Everioe can submit the form.
+     > - All User : Only registered users in the account can submit.
+     > - Selected groups or users : You can input username or user group for this authority.
    * Approval 
-     > - Require hierarchical approval
-     > - Require approval by level
+     > - Require hierarchical approval : Hierarchy based on N+1 settings in manage user.
+     > - Require approval by level : Maximum approval settings of 5 levels and each level can be set for its editable control.
    * Release
      > Who can see the list form :
-     > - Public
-     > - All User
-     > - Selected groups or users
-   * Process Validation
+     > - Public : Everyone can see.
+     > - All User : Only registered users in the account.
+     > - Selected groups or users : You can input username or user group for this authority.
+   * Process Validation :
+     > - Can be edited in the status "On Process".
+     > - Maximum process validation settings of 5 levels and each be set for its editable control.
    * Archive
      > - Token box Archiver List : Input username which will have archive form authority
      > - Switch button Auto Archive : The form automatically enters archive status after submission if the form does not have approval.
