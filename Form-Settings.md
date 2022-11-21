@@ -24,7 +24,7 @@ Here's what we can set in the form design :
      > - No document print
      > - Current layout
      > - Other layout
-3. Document Flow
+3. **Document Flow**
    * Submisson
      > Who can submit the form :
      > - Public : Everioe can submit the form.
@@ -45,6 +45,6 @@ Here's what we can set in the form design :
      > - Token box Archiver List : Input username which will have archive form authority
      > - Switch button Auto Archive : The form automatically enters archive status after submission if the form does not have approval.
      > - Switch button Allow to reopen (reopen the archived form).
-4. Dashboard Charts
-5. Form Dependencies
-6. Events Handling
+4. **Dashboard Charts**
+5. **Form Dependencies**
+6. **Events Handling**
