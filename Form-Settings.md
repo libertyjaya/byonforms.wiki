@@ -39,7 +39,7 @@ Here's what we can set in the form design :
      > - All User : Only registered users in the account.
      > - Selected groups or users : You can input username or user group for this authority.
    * Process Validation :
-     > - Can be edited in the status "On Process".
+     > - Can be edited for validation process in the status "On Process" (checking whether they are appropriate or not).
      > - Maximum process validation settings of 5 levels and each be set for its editable control.
    * Archive
      > - Token box Archiver List : Input username which will have archive form authority
