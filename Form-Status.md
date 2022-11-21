@@ -6,7 +6,7 @@
 3. Approval Pending
    > The list form only appears for users with approval authority but the form cannot be processed anymore because the form is still in the process of being approved by another user for approval.
 4. On Process
-   > List of forms that have been released but can still be edited for validation processing.
+   > List of forms that have been released but can still be edited for validation process (checking whether they are appropriate or not).
 5. Recently Released
    > List of forms that have been released.
 6. Recently Archived
