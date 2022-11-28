@@ -27,7 +27,7 @@ Here's what we can set in the form design :
 3. **Document Flow**
    * Submisson
      > Who can submit the form :
-     > - Public : Everioe can submit the form.
+     > - Public : Everyone can submit the form.
      > - All User : Only registered users in the account can submit.
      > - Selected groups or users : You can input username or user group for this authority.
    * Approval 
